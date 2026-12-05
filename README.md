@@ -198,7 +198,7 @@ The detection output contains predicted object classes, bounding boxes and confi
 
 This project provided practical experience in developing a custom object detection system using YOLO11 and deep learning.
 
-It involved dataset preparation, image annotation, model training, validation and performance evaluation. The model achieved 96.9% mAP@50 on the validation dataset.
+It involved dataset preparation, image annotation, model training, validation and performance evaluation. The model achieved 96.9% mAP@50 on the validation dataset
 
 ## Author
 
@@ -207,3 +207,11 @@ It involved dataset preparation, image annotation, model training, validation an
 B.Tech – Artificial Intelligence and Data Science
 
 **Technical Interests:** Artificial Intelligence | Machine Learning | Deep Learning | Computer Vision
+
+---
+
+## Model Evaluation
+
+### Confusion Matrix
+
+![Confusion Matrix](confusion_matrix.png)
