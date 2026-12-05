@@ -105,19 +105,13 @@ YOLO11-Custom-Object-Detection/
 │
 ├── README.md
 ├── requirements.txt
-├── data.yaml
-├── train.py
-├── detect.py
-├── YOLO11_Training.ipynb
+├── YOLO_Training.ipynb
 │
 ├── screenshots/
-│   ├── detection_output.png
 │   └── confusion_matrix.png
 │
 └── results/
-    ├── results.png
-    ├── PR_curve.png
-    └── F1_curve.png
+    └── training_results.png
 ```
 
 *Note: This is the suggested repository structure. Include only files and screenshots that you have actually uploaded.*
