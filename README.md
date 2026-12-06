@@ -121,7 +121,7 @@ YOLO11-Custom-Object-Detection/
 Clone the repository:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Maheswari-1112
 ```
 
 Navigate to the project directory:
